@@ -1,0 +1,8 @@
+module.exports = {
+    extends: ["next", "next/core-web-vitals", "eslint:recommended", "plugin:prettier/recommended"],
+    plugins: ["prettier"],
+    rules: {
+        "prettier/prettier": "error",
+        "react/react-in-jsx-scope": "off"
+    }
+};

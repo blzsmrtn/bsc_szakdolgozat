@@ -1,0 +1,49 @@
+:root {
+    --fc-page-bg-color: var(--bg);
+    --fc-event-selected-overlay-color: transparent;
+    --fc-today-bg-color: transparent;
+    --fc-event-border-color: #0e0e0e;
+    --fc-practise-color: #2636c6;
+    --fc-lecture-color: #8e17f7;
+}
+
+.fc-media-screen {
+    border: none !important;
+}
+
+.fc th {
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.fc-time-slot {
+    background-color: var(--fc-page-bg-color) !important;
+    border: none !important;
+}
+
+.event-lecture {
+    background-color: var(--fc-lecture-color);
+}
+
+.event-practise {
+    background-color: var(--fc-practise-color);
+}
+
+.event {
+    cursor: pointer;
+    border: 1px solid var(--fc-event-border-color);
+}
+
+thead .fc-timegrid-axis {
+    background-color: var(--color-base-300);
+}
+
+.table th,
+.table td {
+    padding-bottom: 0.5rem !important;
+    padding-top: 0.5rem !important;
+}
+
+a.fc-event:has(div.event) {
+    background-color: gray;
+}
